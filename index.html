@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini AI - Luxury Chat</title>
+  
+  <!-- Google Fonts - Luxury -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="header-left">
+        <div class="avatar">
+          <i class="fas fa-gem"></i>
+        </div>
+        <div class="header-info">
+          <h1>Gemini AI</h1>
+          <p>Your Premium Intelligent Assistant</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          Online
+        </div>
+        <div class="model-selector">
+          <select id="modelSelect">
+            <option value="gemini-2.0-flash">⚡ Flash</option>
+            <option value="gemini-2.5-flash">🔥 Flash 2.5</option>
+            <option value="gemini-2.5-pro">💎 Pro</option>
+            <option value="gemini-2.0-flash-lite">🌙 Lite</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chat-messages" id="chatMessages">
+      <div class="message bot">
+        <div class="message-avatar">
+          <i class="fas fa-gem"></i>
+        </div>
+        <div class="message-content">
+          <i class="fas fa-crown" style="color: var(--gold); margin-right: 8px;"></i>
+          <strong>Welcome to Gemini AI Premium</strong> ✨<br><br>
+          Saya asisten AI tercanggih dari Google.<br>
+          Ada yang bisa saya bantu hari ini?
+        </div>
+      </div>
+    </div>
+    
+    <div class="chat-input-container">
+      <button class="clear-button" id="clearButton" title="Hapus Obrolan">
+        <i class="fas fa-gem"></i>
+      </button>
+      <div class="input-wrapper">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Tulis pesanmu di sini..." autocomplete="off">
+      </div>
+      <button class="send-button" id="sendButton">
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </div>
+    
+    <div class="chat-footer">
+      <i class="fas fa-diamond"></i> Powered by Google Gemini API <i class="fas fa-diamond"></i>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="/js/chat.js"></script>
+</body>
+</html>
+
